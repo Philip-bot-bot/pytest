@@ -72,8 +72,8 @@ ADDITIONAL_PROJECTS = {  # set of additional projects to consider as plugins
 
 
 def escape_rst(text: str) -> str:
-    """Rudimentary attempt to escape special RST characters to appear as
-    plain text."""
+    """Escape special reStructuredText (RST) characters so the text
+    appears correctly in generated documentation."""
     text = (
         text.replace("*", "\\*")
         .replace("<", "\\<")
